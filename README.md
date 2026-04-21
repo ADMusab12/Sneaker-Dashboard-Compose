@@ -6,8 +6,7 @@ A modern sneaker shopping dashboard built using **Jetpack Compose** with smooth 
 
 ## 🎥 Demo
 
-![App Demo](<img width="800" height="450" alt="sneaker" src="https://github.com/user-attachments/assets/887b3ec0-4f77-498e-83d8-23acd50d949c" />
-)
+![App Demo](https://github.com/user-attachments/assets/887b3ec0-4f77-498e-83d8-23acd50d949c)
 
 ---
 
